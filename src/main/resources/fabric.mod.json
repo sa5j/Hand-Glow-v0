@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "heldglow",
+  "version": "${version}",
+  "name": "Held Glow",
+  "description": "Outer rim glow for held items and the player's hand.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.example.heldglow.HeldGlowClient"],
+    "modmenu": ["dev.example.heldglow.config.ModMenuIntegration"]
+  },
+  "mixins": [{ "config": "heldglow.mixins.json", "environment": "client" }],
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": ">=26.2-",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": { "yet_another_config_lib_v3": "*", "modmenu": "*" }
+}

@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "dev.example.heldglow.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "GameRendererMixin", "LevelRendererMixin", "ItemInHandRendererMixin",
+    "HumanoidModelMixin", "LivingEntityRendererMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
